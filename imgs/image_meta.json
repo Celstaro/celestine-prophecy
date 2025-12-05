@@ -1,0 +1,632 @@
+[
+  {
+    "query": "A mystical background image representing travel, migration, and journey to new places",
+    "image_info": {
+      "url": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/13570219/184077_139628.png",
+      "img_format": "PNG",
+      "mode": "P",
+      "file_size": 246192,
+      "width": 1120,
+      "height": 630,
+      "total_pixels": 705600,
+      "basic_score": 0.907577081546953,
+      "file_name": "migration_bg_1.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing travel, migration, and journey to new places",
+    "image_info": {
+      "url": "https://www.jessicaadams.com/wp-content/uploads/2024/06/Horoscope-iStock-scaled.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 165241,
+      "width": 1280,
+      "height": 1208,
+      "total_pixels": 1546240,
+      "basic_score": 0.8617731264280446,
+      "file_name": "migration_bg_9.jpeg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing travel, migration, and journey to new places",
+    "image_info": {
+      "url": "https://jalisadanielleastrology.com/cdn/shop/files/0f9ca5f5-d2c7-467e-97f6-e8de1dda4552_1024x640_30fa64d8-d831-4bf6-9f9f-4f5852b96569.jpg?v=1761620018&width=1445",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 214568,
+      "width": 640,
+      "height": 640,
+      "total_pixels": 409600,
+      "basic_score": 0.8443308217715441,
+      "file_name": "migration_bg_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing health, wellness, and physical wellbeing",
+    "image_info": {
+      "url": "https://www.shambhala.com/pub/media/catalog/product/b/o/body_astrology_interior_2.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 371590,
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "basic_score": 0.8998030972491694,
+      "file_name": "health_bg_9.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing health, wellness, and physical wellbeing",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/71-RgvANLWL._AC_UF1000,1000_QL80_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 83157,
+      "width": 787,
+      "height": 1000,
+      "total_pixels": 787000,
+      "basic_score": 0.8996144854110713,
+      "file_name": "health_bg_3.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing health, wellness, and physical wellbeing",
+    "image_info": {
+      "url": "https://www.shambhala.com/pub/media/catalog/product/b/o/body_astrology_interior_3.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 360241,
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "basic_score": 0.8990869879093889,
+      "file_name": "health_bg_7.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing family relationships, love, and connections for family section",
+    "image_info": {
+      "url": "https://planets.powerfortunes.com/images/astrology-loveguide.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 168489,
+      "width": 1200,
+      "height": 866,
+      "total_pixels": 1039200,
+      "basic_score": 0.939971896935071,
+      "file_name": "family_bg_2.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing family relationships, love, and connections for family section",
+    "image_info": {
+      "url": "https://thumbs.dreamstime.com/b/family-love-timeline-celebrating-special-dates-heart-fingerprint-design-personal-connections-generative-ai-unique-406020052.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 60239,
+      "width": 800,
+      "height": 863,
+      "total_pixels": 690400,
+      "basic_score": 0.8912460288459826,
+      "file_name": "family_bg_4.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing family relationships, love, and connections for family section",
+    "image_info": {
+      "url": "https://thevedatalks.com/wp-content/uploads/2025/10/Family-Relationships-1024x534.png",
+      "img_format": "PNG",
+      "mode": "P",
+      "file_size": 251365,
+      "width": 1024,
+      "height": 534,
+      "total_pixels": 546816,
+      "basic_score": 0.8686124102895826,
+      "file_name": "family_bg_3.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing marriage, love, and romantic relationships",
+    "image_info": {
+      "url": "https://astrosight.ai/_next/image?url=https%3A%2F%2Faccessible-feast-d2287c033e.media.strapiapp.com%2Flove_marriage_signs_in_hand_5cefd3b3a6.webp&w=1920&q=70&dpl=dpl_7br9UT4q4gKvkGyrv1m1BRbxovRf",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 55960,
+      "width": 1344,
+      "height": 768,
+      "total_pixels": 1032192,
+      "basic_score": 0.9290632002056878,
+      "file_name": "marital_bg_3.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing marriage, love, and romantic relationships",
+    "image_info": {
+      "url": "https://astralmystic.com/wp-content/uploads/2025/11/Celestial-Heaven-Astrology-House-7-Relationships.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 132967,
+      "width": 941,
+      "height": 944,
+      "total_pixels": 888304,
+      "basic_score": 0.9259504908546129,
+      "file_name": "marital_bg_4.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing marriage, love, and romantic relationships",
+    "image_info": {
+      "url": "https://cdn.spafinder.com/2016/06/wedding-astrology-768x1024.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 82944,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "basic_score": 0.899433825295565,
+      "file_name": "marital_bg_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image showing life events, journey, and important life changes",
+    "image_info": {
+      "url": "https://substackcdn.com/image/fetch/$s_!GkBf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fbb1b45-e5e8-458d-b7b6-6c98c112359b_1080x1080.png",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 335307,
+      "width": 1080,
+      "height": 1080,
+      "total_pixels": 1166400,
+      "basic_score": 0.9398997225697515,
+      "file_name": "life_events_bg_3.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image showing life events, journey, and important life changes",
+    "image_info": {
+      "url": "https://birchfieldastrology.com/wp-content/uploads/2020/07/timeline-heading.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 241849,
+      "width": 1489,
+      "height": 723,
+      "total_pixels": 1076547,
+      "basic_score": 0.924666628723424,
+      "file_name": "life_events_bg_5.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image showing life events, journey, and important life changes",
+    "image_info": {
+      "url": "https://www.sunnyray.org/SuncevaZraka/443.png",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 1304322,
+      "width": 1527,
+      "height": 849,
+      "total_pixels": 1296423,
+      "basic_score": 0.920410121720591,
+      "file_name": "life_events_bg_2.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing personality, mind, and character traits",
+    "image_info": {
+      "url": "https://easy-peasy.ai/cdn-cgi/image/quality=95,format=auto,width=800/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/ee441d78-52f4-49bd-a0d4-b0eb5c0ecaec.png",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 354918,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.9127975700277594,
+      "file_name": "personality_bg_5.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing personality, mind, and character traits",
+    "image_info": {
+      "url": "https://themindsjournal.com/wp-content/uploads/2024/09/The-Signs-As-Natural-Phenomena-1.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 89159,
+      "width": 700,
+      "height": 700,
+      "total_pixels": 490000,
+      "basic_score": 0.8527061878751128,
+      "file_name": "personality_bg_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing personality, mind, and character traits",
+    "image_info": {
+      "url": "https://themindsjournal.com/wp-content/uploads/2024/09/What-Mayan-Zodiac-Sign-Says-About-Personality-1.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 72072,
+      "width": 960,
+      "height": 500,
+      "total_pixels": 480000,
+      "basic_score": 0.8417486070432448,
+      "file_name": "personality_bg_9.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing spirituality, cosmic energy, and mystical elements",
+    "image_info": {
+      "url": "https://cdn.earthlysoul.net/wp-content/uploads/2023/05/zodiac-crystals-cosmic-energy.jpg.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 156510,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9319654177323787,
+      "file_name": "spiritual_bg_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing spirituality, cosmic energy, and mystical elements",
+    "image_info": {
+      "url": "https://d32ht52sikt2me.cloudfront.net/media/blog/view/resized/990x557/zodiac_signs_and_their_gemstones_1.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 69842,
+      "width": 990,
+      "height": 557,
+      "total_pixels": 551430,
+      "basic_score": 0.8664802819889336,
+      "file_name": "spiritual_bg_1.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing spirituality, cosmic energy, and mystical elements",
+    "image_info": {
+      "url": "https://images.squarespace-cdn.com/content/v1/600b2715fae93c1f86ac20b9/40b12e17-368c-4605-bb54-79510a08cb5d/Blog+Pins.png",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 1762958,
+      "width": 1000,
+      "height": 1500,
+      "total_pixels": 1500000,
+      "basic_score": 0.8217383490061343,
+      "file_name": "spiritual_bg_3.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing career, success, and financial prosperity",
+    "image_info": {
+      "url": "https://static.toiimg.com/thumb/msid-118357031,width-1280,height-720,resizemode-4/118357031.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 232602,
+      "width": 1280,
+      "height": 720,
+      "total_pixels": 921600,
+      "basic_score": 0.9422332174980216,
+      "file_name": "career_bg_7.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing career, success, and financial prosperity",
+    "image_info": {
+      "url": "https://planets.powerfortunes.com/images/astrology-business-success.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 151660,
+      "width": 1200,
+      "height": 866,
+      "total_pixels": 1039200,
+      "basic_score": 0.938427789486846,
+      "file_name": "career_bg_0.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image representing career, success, and financial prosperity",
+    "image_info": {
+      "url": "https://www.yourtango.com/sites/default/files/image_blog/2025-10/zodiac-signs-financial-success-october-20-26-2025.png",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 99250,
+      "width": 1360,
+      "height": 765,
+      "total_pixels": 1040400,
+      "basic_score": 0.933360301072018,
+      "file_name": "career_bg_8.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image related to physical appearance, beauty, and physical traits",
+    "image_info": {
+      "url": "https://miro.medium.com/v2/resize:fit:1400/0*-FyAI17jequwteiE.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 103356,
+      "width": 1344,
+      "height": 768,
+      "total_pixels": 1032192,
+      "basic_score": 0.9337778348933917,
+      "file_name": "appearance_bg_5.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image related to physical appearance, beauty, and physical traits",
+    "image_info": {
+      "url": "https://miro.medium.com/v2/resize:fit:1200/0*-pZNQclUlKtd58ot.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 68183,
+      "width": 1200,
+      "height": 686,
+      "total_pixels": 823200,
+      "basic_score": 0.917612630485608,
+      "file_name": "appearance_bg_1.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image related to physical appearance, beauty, and physical traits",
+    "image_info": {
+      "url": "https://starsignstyle.com/wp-content/uploads/2016/11/starlit_astrology_makeup.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 451217,
+      "width": 650,
+      "height": 650,
+      "total_pixels": 422500,
+      "basic_score": 0.8591842759653954,
+      "file_name": "appearance_bg_3.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image showing astrological symbols, birth chart, or celestial elements for personal information section",
+    "image_info": {
+      "url": "https://blindforestbooks.com/cdn/shop/files/ScreenShot2024-06-27at2.36.24PM_949x.png?v=1719509802",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 937250,
+      "width": 949,
+      "height": 713,
+      "total_pixels": 676637,
+      "basic_score": 0.9299501383813655,
+      "file_name": "personal_info_bg_9.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image showing astrological symbols, birth chart, or celestial elements for personal information section",
+    "image_info": {
+      "url": "https://mymodernmet.com/wp/wp-content/uploads/2021/04/astrology-history-1.jpg",
+      "img_format": "JPEG",
+      "mode": "CMYK",
+      "file_size": 1309954,
+      "width": 750,
+      "height": 750,
+      "total_pixels": 562500,
+      "basic_score": 0.8988476936668057,
+      "file_name": "personal_info_bg_5.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background image showing astrological symbols, birth chart, or celestial elements for personal information section",
+    "image_info": {
+      "url": "https://img.freepik.com/premium-vector/zodiac-circle-round-horoscope-birth-chart-with-zodiac-signs-celestial-elements-sun-moon-hand-drawn-line-astrological-wheel-surround-frame-with-vector-mystical-symbols_843574-664.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 130530,
+      "width": 626,
+      "height": 626,
+      "total_pixels": 391876,
+      "basic_score": 0.829539724182435,
+      "file_name": "personal_info_bg_4.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A beautiful mystical background with heart, love symbols and sacred geometry for marital section",
+    "image_info": {
+      "url": "https://thumbs.dreamstime.com/b/metatrons-cube-flower-life-heart-sacred-geometry-abstract-background-metatrons-cube-flower-life-heart-sacred-169490670.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 101196,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.8891858452909224,
+      "file_name": "marital_alt_1.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A beautiful mystical background with heart, love symbols and sacred geometry for marital section",
+    "image_info": {
+      "url": "https://thumbs.dreamstime.com/b/sacred-geometry-style-romantic-love-polygonal-heart-interlocking-futuristic-geometric-shapes-hipster-tattoo-sketch-white-160579519.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 49696,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.8835406264209006,
+      "file_name": "marital_alt_3.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A beautiful mystical background with heart, love symbols and sacred geometry for marital section",
+    "image_info": {
+      "url": "https://as2.ftcdn.net/jpg/03/48/82/05/1000_F_348820511_jZPzwmONHInfPfzhhXeAz2FrHrYJqjQQ.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 160412,
+      "width": 1000,
+      "height": 563,
+      "total_pixels": 563000,
+      "basic_score": 0.8792789646367029,
+      "file_name": "marital_alt_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A dark purple mystical background with zodiac wheel and birth chart elements for personal information",
+    "image_info": {
+      "url": "https://curiouscauldron.com.au/cdn/shop/files/ZPAC50_2.jpg?v=1705025898&width=1445",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 154661,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.8947771323920838,
+      "file_name": "personal_alt_5.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A dark purple mystical background with zodiac wheel and birth chart elements for personal information",
+    "image_info": {
+      "url": "https://thumbs.dreamstime.com/b/circular-zodiac-chart-featuring-astrological-symbols-circular-zodiac-chart-featuring-astrological-symbols-constellations-412836285.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 136777,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.8929392049581392,
+      "file_name": "personal_alt_6.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A dark purple mystical background with zodiac wheel and birth chart elements for personal information",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/1280278639/vector/zodiac-astrology-circle-astrological-constellation-wheel-zodiac-horoscope-signs-mystical.jpg?s=612x612&w=0&k=20&c=4BbgxKKrRd1OL3SoBE0IMqoVURGJFGiwwUzVAivsJnc=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 75188,
+      "width": 612,
+      "height": 612,
+      "total_pixels": 374544,
+      "basic_score": 0.8173516164216047,
+      "file_name": "personal_alt_1.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background representing beauty, face and physical appearance with crystals",
+    "image_info": {
+      "url": "http://ryokosha.co.in/cdn/shop/articles/DALL_E_2024-10-06_16.06.49_-_An_artistic_illustration_showcasing_a_variety_of_crystals_with_a_mystical_ancient_feel._The_scene_should_feature_crystals_like_clear_quartz_amethyst.webp?v=1728211057",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 360397,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9483637371015691,
+      "file_name": "appearance_alt_7.webp"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background representing beauty, face and physical appearance with crystals",
+    "image_info": {
+      "url": "https://riyogems.com/cdn/shop/articles/out-0_cddda3f6-faa2-48af-b170-91231a9f2c72_1100x.png?v=1741353840",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 811684,
+      "width": 1100,
+      "height": 629,
+      "total_pixels": 691900,
+      "basic_score": 0.9324542699862819,
+      "file_name": "appearance_alt_4.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background representing beauty, face and physical appearance with crystals",
+    "image_info": {
+      "url": "https://miro.medium.com/0*-pZNQclUlKtd58ot.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 72137,
+      "width": 1344,
+      "height": 768,
+      "total_pixels": 1032192,
+      "basic_score": 0.9306942927392994,
+      "file_name": "appearance_alt_1.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background for file upload section with cosmic elements and documents",
+    "image_info": {
+      "url": "https://as1.ftcdn.net/jpg/04/50/80/84/1000_F_450808476_e3sxe84dnDZavtwgsmMLsmljHCV5wpXT.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 451701,
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "basic_score": 0.9546006720407542,
+      "file_name": "upload_bg_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background for file upload section with cosmic elements and documents",
+    "image_info": {
+      "url": "https://images.stockcake.com/public/e/e/d/eed8ed0c-828f-43eb-a8fe-2811b2bd8c5d/mystical-astrological-art-stockcake.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 470270,
+      "width": 816,
+      "height": 1456,
+      "total_pixels": 1188096,
+      "basic_score": 0.9055044136604283,
+      "file_name": "upload_bg_9.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A mystical background for file upload section with cosmic elements and documents",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/61C5Cq8ShfL._AC_UF1000,1000_QL80_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 71782,
+      "width": 811,
+      "height": 1000,
+      "total_pixels": 811000,
+      "basic_score": 0.9005169411469021,
+      "file_name": "upload_bg_6.jpg"
+    },
+    "llm_score": null
+  }
+]
